@@ -1,5 +1,319 @@
 const projects = [
   // ==========================
+  // NEWLY ADDED PROJECTS
+  // ==========================
+  {
+    type: "Shopify",
+
+    img: "/shivarah/Untitled Design (53).png",
+    title: "Shivarah Store",
+    category: "Ethnic Fashion & Apparel",
+
+    description:
+      "Designed and developed an elegant Shopify e-commerce storefront for Shivarah, featuring Indian ethnic wear, designer kurta sets, velvet collections, and festive apparel. Crafted with rich visual merchandising, responsive layouts, and smooth shopping navigation.",
+
+    preview: "https://shivarah.com/",
+    caseStudy: "/portfolio",
+
+    images: [
+      "/shivarah/BM WEBSITE IMAGES (20).png",
+      "/shivarah/BM WEBSITE IMAGES (21).png",
+      "/shivarah/BM WEBSITE IMAGES (22).png",
+      "/shivarah/BM WEBSITE IMAGES (23).png",
+      "/shivarah/BM WEBSITE IMAGES (24).png",
+    ],
+
+    impact: {
+      value: "100%",
+      label: "Custom Shopify Storefront",
+    },
+
+    meta: {
+      client: "Shivarah",
+      services: "UI/UX Design, Shopify Development",
+      industry: "Ethnic Wear & Fashion",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Fully",
+        bold: "Responsive Design",
+      },
+      {
+        faIcon: "fa-cart-shopping",
+        value: "Shopify",
+        label: "Seamless",
+        bold: "Shopping Experience",
+      },
+      {
+        faIcon: "fa-layer-group",
+        value: "Curated",
+        label: "Festive",
+        bold: "Collection Pages",
+      },
+      {
+        faIcon: "fa-palette",
+        value: "Luxury",
+        label: "Ethnic",
+        bold: "Brand Aesthetic",
+      },
+    ],
+  },
+  {
+    type: "Website Development",
+
+    img: "/jptiffinandmeals/Untitled Design (52).png",
+    title: "JP Tiffin & Meals",
+    category: "Food & Meal Delivery",
+
+    description:
+      "Built a clean, appetizing React.js website for JP Tiffin & Meals, a chef-made Indian tiffin and healthy meal plan delivery service. Features clear vegetarian and non-vegetarian plan breakdowns, intuitive navigation, and mobile-friendly ordering inquiries.",
+
+    preview: "https://www.jptiffinandmeals.com/",
+    caseStudy: "/portfolio",
+
+    images: [
+      "/jptiffinandmeals/BM WEBSITE IMAGES (16).png",
+      "/jptiffinandmeals/BM WEBSITE IMAGES (17).png",
+      "/jptiffinandmeals/BM WEBSITE IMAGES (18).png",
+      "/jptiffinandmeals/JP Tiffin Meal Plans Workspace.png",
+    ],
+
+    impact: {
+      value: "React.js",
+      label: "Meal Plan & Ordering Website",
+    },
+
+    meta: {
+      client: "JP Tiffin & Meals",
+      services: "UI/UX Design, React Website Development",
+      industry: "Food & Tiffin Services",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["React.js", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Mobile-First",
+        bold: "Responsive Design",
+      },
+      {
+        faIcon: "fa-utensils",
+        value: "Menu Plans",
+        label: "Clear",
+        bold: "Tiffin Tiers",
+      },
+      {
+        faIcon: "fa-compass",
+        value: "Intuitive",
+        label: "Simple",
+        bold: "Order Journey",
+      },
+      {
+        faIcon: "fa-react",
+        value: "React.js",
+        label: "Fast",
+        bold: "Modern Web App",
+      },
+    ],
+  },
+  {
+    type: "Website Development",
+
+    img: "/ishandigitalacadem/Untitled Design (51).png",
+    title: "Ishan Digital Academy",
+    category: "EdTech & Studio Rentals",
+
+    description:
+      "Designed and developed a professional website for Ishan Digital Academy showcasing digital classroom and 4K recording studio rentals for educators and creators. Structured with clear service sections, booking inquiries, and responsive performance across all devices.",
+
+    preview: "https://ishandigitalacademy.com/",
+    caseStudy: "/portfolio",
+
+    images: [
+      "/ishandigitalacadem/BM WEBSITE IMAGES (11).png",
+      "/ishandigitalacadem/BM WEBSITE IMAGES (12).png",
+      "/ishandigitalacadem/BM WEBSITE IMAGES (13).png",
+      "/ishandigitalacadem/BM WEBSITE IMAGES (14).png",
+      "/ishandigitalacadem/BM WEBSITE IMAGES (15).png",
+    ],
+
+    impact: {
+      value: "Responsive",
+      label: "Lead-Focused Business Website",
+    },
+
+    meta: {
+      client: "Ishan Digital Academy",
+      services: "UI/UX Design, Website Development",
+      industry: "Education & Studio Services",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Multi-Device",
+        bold: "Responsive Design",
+      },
+      {
+        faIcon: "fa-video",
+        value: "4K Studio",
+        label: "Service",
+        bold: "Showcase",
+      },
+      {
+        faIcon: "fa-layer-group",
+        value: "Structured",
+        label: "Clear",
+        bold: "Service Sections",
+      },
+      {
+        faIcon: "fa-compass",
+        value: "Lead-Ready",
+        label: "Easy",
+        bold: "Booking Inquiries",
+      },
+    ],
+  },
+  {
+    type: "Shopify",
+
+    img: "/lumenreads/Untitled Design (50).png",
+    title: "Lumen Reads",
+    category: "Digital Bookstore & Publishing",
+
+    description:
+      "Created a modern digital bookstore experience for Lumen Reads, offering curated e-books centered on personal growth, mindful living, and ancient wisdom. Designed for effortless browsing, clear content previews, and instant digital delivery.",
+
+    preview: "https://lumenreads.in/",
+    caseStudy: "/portfolio",
+
+    images: [
+      "/lumenreads/BM WEBSITE IMAGES (6).png",
+      "/lumenreads/BM WEBSITE IMAGES (7).png",
+      "/lumenreads/BM WEBSITE IMAGES (8).png",
+      "/lumenreads/BM WEBSITE IMAGES (9).png",
+      "/lumenreads/BM WEBSITE IMAGES (10).png",
+    ],
+
+    impact: {
+      value: "100%",
+      label: "Digital Product Storefront",
+    },
+
+    meta: {
+      client: "Lumen Reads",
+      services: "UI/UX Design, E-Commerce Development",
+      industry: "Digital Publishing & E-Books",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Fully",
+        bold: "Responsive Layout",
+      },
+      {
+        faIcon: "fa-book-open",
+        value: "Digital",
+        label: "Instant",
+        bold: "E-Book Delivery",
+      },
+      {
+        faIcon: "fa-compass",
+        value: "Intuitive",
+        label: "Clean",
+        bold: "Book Discovery",
+      },
+      {
+        faIcon: "fa-gauge-high",
+        value: "Fast",
+        label: "Optimized",
+        bold: "Store Speed",
+      },
+    ],
+  },
+  {
+    type: "Shopify",
+
+    img: "/knottedtales/Untitled design (47).png",
+    title: "Knotted Tales Store",
+    category: "Handcrafted & Home Decor",
+
+    description:
+      "Designed and developed an e-commerce store for Knotted Tales, showcasing handcrafted macrame creations, wall hangings, and fiber-art home decor. Built with a clean visual layout, responsive design, and smooth product discovery to highlight artisan craftsmanship.",
+
+    preview: "https://www.knottedtales.com/",
+    caseStudy: "/portfolio",
+
+    images: [
+      "/knottedtales/BM WEBSITE IMAGES.png",
+      "/knottedtales/BM WEBSITE IMAGES (1).png",
+      "/knottedtales/BM WEBSITE IMAGES (2).png",
+      "/knottedtales/BM WEBSITE IMAGES (3).png",
+      "/knottedtales/BM WEBSITE IMAGES (4).png",
+      "/knottedtales/BM WEBSITE IMAGES (5).png",
+    ],
+
+    impact: {
+      value: "100%",
+      label: "Custom E-Commerce Storefront",
+    },
+
+    meta: {
+      client: "Knotted Tales",
+      services: "UI/UX Design, E-Commerce Development",
+      industry: "Handcrafted Decor & Lifestyle",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Fully",
+        bold: "Responsive Design",
+      },
+      {
+        faIcon: "fa-cart-shopping",
+        value: "Smooth",
+        label: "Seamless",
+        bold: "Shopping Experience",
+      },
+      {
+        faIcon: "fa-layer-group",
+        value: "Curated",
+        label: "Organised",
+        bold: "Product Collections",
+      },
+      {
+        faIcon: "fa-palette",
+        value: "Artisan",
+        label: "Craft-Focused",
+        bold: "Brand Presentation",
+      },
+    ],
+  },
+
+  // ==========================
   // SHOPIFY PROJECTS
   // ==========================
   {
@@ -1007,6 +1321,348 @@ const projects = [
       },
     ],
   },
+
+  // ==========================
+  // PENDING NEW PROJECTS (ADD IMAGES & UNCOMMENT TO PUBLISH)
+  // ==========================
+  /*
+  {
+    type: "Shopify",
+
+    img: "", // TODO: Add main card image
+    title: "Kaduthota Organics Store",
+    category: "Organic & Farm Goods",
+
+    description:
+      "Designed and developed an online storefront for Kaduthota Organics, offering small-batch, farm-fresh organic essentials such as raw forest honey and Lakadong turmeric. The site emphasizes trust, clean product storytelling, mobile-first usability, and frictionless checkout.",
+
+    preview: "https://kaduthotaorganics.com/",
+    caseStudy: "/portfolio",
+
+    images: [], // TODO: Add gallery images
+
+    impact: {
+      value: "100%",
+      label: "Organic D2C Store Development",
+    },
+
+    meta: {
+      client: "Kaduthota Organics",
+      services: "UI/UX Design, E-Commerce Development",
+      industry: "Organic Food & Wellness",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Mobile-First",
+        bold: "Responsive Design",
+      },
+      {
+        faIcon: "fa-cart-shopping",
+        value: "D2C",
+        label: "Conversion-Focused",
+        bold: "Checkout Flow",
+      },
+      {
+        faIcon: "fa-gauge-high",
+        value: "95+",
+        label: "Fast",
+        bold: "Page Performance",
+      },
+      {
+        faIcon: "fa-leaf",
+        value: "Organic",
+        label: "Farm-Fresh",
+        bold: "Brand Identity",
+      },
+    ],
+  },
+  {
+    type: "Shopify",
+
+    img: "", // TODO: Add main card image
+    title: "The Tunics Store",
+    category: "Women's Fashion & Apparel",
+
+    description:
+      "Built a contemporary fashion e-commerce store for The Tunics, highlighting timeless silhouettes and modern women's tunics. Focused on minimalist editorial aesthetics, intuitive size & category filtering, and high-converting product pages.",
+
+    preview: "https://thetunics.in/",
+    caseStudy: "/portfolio",
+
+    images: [], // TODO: Add gallery images
+
+    impact: {
+      value: "CRO",
+      label: "Fashion Storefront Design",
+    },
+
+    meta: {
+      client: "The Tunics",
+      services: "UI/UX Design, E-Commerce Development",
+      industry: "Women's Clothing & Fashion",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Mobile-First",
+        bold: "Store Design",
+      },
+      {
+        faIcon: "fa-cart-shopping",
+        value: "Smooth",
+        label: "Optimized",
+        bold: "Checkout Flow",
+      },
+      {
+        faIcon: "fa-layer-group",
+        value: "Clean",
+        label: "Structured",
+        bold: "Product Catalog",
+      },
+      {
+        faIcon: "fa-palette",
+        value: "Modern",
+        label: "Editorial",
+        bold: "Brand Look",
+      },
+    ],
+  },
+  {
+    type: "Shopify",
+
+    img: "", // TODO: Add main card image
+    title: "SRB Divine Store",
+    category: "Devotional & Wholesale",
+
+    description:
+      "Developed an online wholesale and retail storefront for SRB Divine Store (Shree Rastogi Brothers), specializing in divine and religious items such as deity aasans and pooja essentials. Designed for easy bulk browsing, clear categorization, and reliable ordering.",
+
+    preview: "https://srbdivinestore.com/",
+    caseStudy: "/portfolio",
+
+    images: [], // TODO: Add gallery images
+
+    impact: {
+      value: "100%",
+      label: "Wholesale & Retail E-Commerce",
+    },
+
+    meta: {
+      client: "Shree Rastogi Brothers",
+      services: "UI/UX Design, E-Commerce Development",
+      industry: "Devotional & Spiritual Goods",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Fully",
+        bold: "Responsive Store",
+      },
+      {
+        faIcon: "fa-cart-shopping",
+        value: "Wholesale",
+        label: "Streamlined",
+        bold: "Bulk Ordering",
+      },
+      {
+        faIcon: "fa-layer-group",
+        value: "Organised",
+        label: "Easy",
+        bold: "Category Discovery",
+      },
+      {
+        faIcon: "fa-gauge-high",
+        value: "Fast",
+        label: "Optimized",
+        bold: "Performance",
+      },
+    ],
+  },
+  {
+    type: "Website Development",
+
+    img: "", // TODO: Add main card image
+    title: "Leela Al Tijara",
+    category: "Industrial & Global Trade",
+
+    description:
+      "Designed and developed a corporate website for Leela Al Tijara representing global chemical sourcing, distribution, and supply-chain logistics. Built with an authoritative B2B layout, structured service pages, and responsive usability.",
+
+    preview: "https://leelaaltijara.com/",
+    caseStudy: "/portfolio",
+
+    images: [], // TODO: Add gallery images
+
+    impact: {
+      value: "B2B",
+      label: "Corporate Website Development",
+    },
+
+    meta: {
+      client: "Leela Al Tijara",
+      services: "UI/UX Design, Corporate Website Development",
+      industry: "Chemical Sourcing & Logistics",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Multi-Device",
+        bold: "Responsive Design",
+      },
+      {
+        faIcon: "fa-globe",
+        value: "Global",
+        label: "B2B Trade",
+        bold: "Presence",
+      },
+      {
+        faIcon: "fa-layer-group",
+        value: "Structured",
+        label: "Clear",
+        bold: "Service Overview",
+      },
+      {
+        faIcon: "fa-compass",
+        value: "Intuitive",
+        label: "Business",
+        bold: "Inquiry Flow",
+      },
+    ],
+  },
+  {
+    type: "Website Development",
+
+    img: "", // TODO: Add main card image
+    title: "Kelzuno",
+    category: "Media & Lifestyle",
+
+    description:
+      "Designed and developed the Kelzuno digital content platform covering technology, travel, gaming, automotive, and education. Built for fast reading, clean editorial typography, structured categories, and SEO-friendly performance.",
+
+    preview: "https://kelzuno.in/",
+    caseStudy: "/portfolio",
+
+    images: [], // TODO: Add gallery images
+
+    impact: {
+      value: "SEO",
+      label: "Content & Publishing Platform",
+    },
+
+    meta: {
+      client: "Kelzuno",
+      services: "UI/UX Design, Website Development",
+      industry: "Digital Media & Publishing",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Fully",
+        bold: "Responsive Reading",
+      },
+      {
+        faIcon: "fa-layer-group",
+        value: "Multi-Niche",
+        label: "Organised",
+        bold: "Content Categories",
+      },
+      {
+        faIcon: "fa-gauge-high",
+        value: "95+",
+        label: "Fast",
+        bold: "Page Speed",
+      },
+      {
+        faIcon: "fa-compass",
+        value: "SEO-Ready",
+        label: "Clean",
+        bold: "Site Architecture",
+      },
+    ],
+  },
+  {
+    type: "Shopify",
+
+    img: "", // TODO: Add main card image
+    title: "ROF Nutrition Store",
+    category: "Fitness & Nutrition",
+
+    description:
+      "Designed and developed a high-energy e-commerce store for ROF Nutrition, a sports nutrition brand offering pre-workouts and fitness supplements. Focused on bold athletic branding, clear product benefits, and conversion-ready checkout.",
+
+    preview: "https://www.rofnutrition.com/",
+    caseStudy: "/portfolio",
+
+    images: [], // TODO: Add gallery images
+
+    impact: {
+      value: "100%",
+      label: "Sports Nutrition E-Commerce",
+    },
+
+    meta: {
+      client: "ROF Nutrition",
+      services: "UI/UX Design, E-Commerce Development",
+      industry: "Sports Nutrition & Supplements",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Mobile-First",
+        bold: "Store Design",
+      },
+      {
+        faIcon: "fa-cart-shopping",
+        value: "D2C",
+        label: "High-Converting",
+        bold: "Product Pages",
+      },
+      {
+        faIcon: "fa-dumbbell",
+        value: "Fitness",
+        label: "Bold Athletic",
+        bold: "Brand Identity",
+      },
+      {
+        faIcon: "fa-gauge-high",
+        value: "Fast",
+        label: "Optimized",
+        bold: "Performance",
+      },
+    ],
+  },
+  */
 ];
 
 export default projects;
