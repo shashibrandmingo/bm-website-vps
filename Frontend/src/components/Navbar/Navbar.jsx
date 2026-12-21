@@ -393,7 +393,7 @@ export default function Navbar({ openPopup }) {
               {/* Logo */}
               <div className="logo">
                 <Link to="/" onClick={closeMobileMenu}>
-                  <img src="/Cloudinary-images/Group-19-2-1024x199_pnnsp8.png" alt="Brandmingo - Digital Marketing Company in Noida Sector 62" />
+                  <img src="/Cloudinary-images/Group-19-2-1024x199_pnnsp8.png" alt="Brandmingo" />
                 </Link>
               </div>
 
@@ -612,7 +612,7 @@ export default function Navbar({ openPopup }) {
             <div className="upper-box">
               <div className="nav-logo">
                 <Link to="/" onClick={closeMobileMenu}>
-                  <img src="/Cloudinary-images/Group-19-2-1024x199_pnnsp8.png" alt="Brandmingo - Digital Marketing Company in Noida Sector 62" />
+                  <img src="/Cloudinary-images/Group-19-2-1024x199_pnnsp8.png" alt="Brandmingo" />
                 </Link>
               </div>
               <div className="close-btn" onClick={closeMobileMenu}>

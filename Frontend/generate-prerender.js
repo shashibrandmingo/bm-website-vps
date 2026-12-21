@@ -400,8 +400,20 @@ function generatePrerender() {
       `<meta name="twitter:description" content="${data.description.replace(/"/g, '&quot;')}" />`
     );
 
-    // 7. Inject Route-Specific FAQ & Breadcrumb Schema
-    let extraSchemas = [];
+    // 7. Inject Route-Specific WebPage, FAQ & Breadcrumb Schema
+    let extraSchemas = [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": `${canonicalUrl}#webpage`,
+        "url": canonicalUrl,
+        "name": data.title,
+        "description": data.description,
+        "inLanguage": "en-IN",
+        "isPartOf": { "@id": `${BASE_URL}/#website` },
+        "about": { "@id": `${BASE_URL}/#localbusiness` },
+      },
+    ];
     if (route !== "/") {
       extraSchemas.push({
         "@context": "https://schema.org",
@@ -445,16 +457,19 @@ function generatePrerender() {
       html = html.replace("</head>", `${schemaScripts}\n  </head>`);
     }
 
-    // 8. Crawlable semantic content inside <div id="root"> (Fixes Discovered - currently not indexed)
+    // 8. Crawlable semantic content inside <div id="root"> (visually-hidden to prevent FOUC flash while keeping <h1>/<p> indexable)
     const crawlableFallback = `
     <div id="root">
-      <header style="padding: 40px 20px; text-align: center; background: #0b0b0f; color: #fff;">
-        <h1 style="color: #ff6b1e; font-size: 32px; font-weight: 800; margin-bottom: 12px;">${data.h1 || data.title}</h1>
-        <p style="font-size: 16px; max-width: 800px; margin: 0 auto; color: rgba(255,255,255,0.75); line-height: 1.6;">${data.description}</p>
-      </header>
       <div class="bm-initial-bar">
         <div class="bm-initial-progress"></div>
       </div>
+      <div class="bm-initial-nav">
+        <img src="/brandmingo-fab-iocn.png" alt="Brandmingo" class="bm-initial-logo" />
+      </div>
+      <header class="visually-hidden">
+        <h1>${data.h1 || data.title}</h1>
+        <p>${data.description}</p>
+      </header>
     </div>`;
 
     html = html.replace(/<div id="root">[\s\S]*?<\/div>\s*<script/is, crawlableFallback.trim() + "\n    <script");
