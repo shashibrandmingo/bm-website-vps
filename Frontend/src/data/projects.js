@@ -5,6 +5,314 @@ const projects = [
   {
     type: "Shopify",
 
+    img: "/tunic/Untitled Design - 2026-12-21T153054.432.jpg",
+    title: "The Tunics Store",
+    category: "Women's Fashion & Apparel",
+
+    description:
+      "Built a contemporary Shopify fashion e-commerce store for The Tunics, highlighting timeless silhouettes and modern women's tunics. Focused on minimalist editorial aesthetics, intuitive size & category filtering, and high-converting product pages.",
+
+    preview: "https://thetunics.in/",
+    caseStudy: "/portfolio",
+
+    images: [
+      "/tunic/BM WEBSITE IMAGES (13).jpg",
+      "/tunic/BM WEBSITE IMAGES (14).jpg",
+      "/tunic/BM WEBSITE IMAGES (15).jpg",
+      "/tunic/BM WEBSITE IMAGES (16).jpg",
+    ],
+
+    impact: {
+      value: "CRO",
+      label: "Custom Shopify Fashion Store",
+    },
+
+    meta: {
+      client: "The Tunics",
+      services: "UI/UX Design, Shopify Development",
+      industry: "Women's Clothing & Fashion",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Mobile-First",
+        bold: "Store Design",
+      },
+      {
+        faIcon: "fa-cart-shopping",
+        value: "Shopify",
+        label: "Optimized",
+        bold: "Checkout Flow",
+      },
+      {
+        faIcon: "fa-layer-group",
+        value: "Clean",
+        label: "Structured",
+        bold: "Product Catalog",
+      },
+      {
+        faIcon: "fa-palette",
+        value: "Modern",
+        label: "Editorial",
+        bold: "Brand Look",
+      },
+    ],
+  },
+  {
+    type: "Shopify",
+
+    img: "/srbdivinestore/Untitled Design - 2026-12-21T141936.807.jpg",
+    title: "SRB Divine Store",
+    category: "Devotional & Wholesale",
+
+    description:
+      "Developed a full Shopify wholesale and retail storefront for SRB Divine Store (Shree Rastogi Brothers), specializing in divine and religious items such as deity aasans and pooja essentials. Designed for easy bulk browsing, clear categorization, and reliable ordering.",
+
+    preview: "https://srbdivinestore.com/",
+    caseStudy: "/portfolio",
+
+    images: [
+      "/srbdivinestore/BM WEBSITE IMAGES (8).jpg",
+      "/srbdivinestore/BM WEBSITE IMAGES (9).jpg",
+      "/srbdivinestore/BM WEBSITE IMAGES (10).jpg",
+      "/srbdivinestore/BM WEBSITE IMAGES (11).jpg",
+      "/srbdivinestore/BM WEBSITE IMAGES (12).jpg",
+    ],
+
+    impact: {
+      value: "100%",
+      label: "Custom Shopify Wholesale Store",
+    },
+
+    meta: {
+      client: "Shree Rastogi Brothers",
+      services: "UI/UX Design, Shopify Development",
+      industry: "Devotional & Spiritual Goods",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Fully",
+        bold: "Responsive Store",
+      },
+      {
+        faIcon: "fa-cart-shopping",
+        value: "Shopify",
+        label: "Streamlined",
+        bold: "Bulk Ordering",
+      },
+      {
+        faIcon: "fa-layer-group",
+        value: "Organised",
+        label: "Easy",
+        bold: "Category Discovery",
+      },
+      {
+        faIcon: "fa-gauge-high",
+        value: "Fast",
+        label: "Optimized",
+        bold: "Performance",
+      },
+    ],
+  },
+  {
+    type: "Full Stack",
+
+    img: "/leela/Untitled Design - 2026-12-21T135121.876.jpg",
+    title: "Leela Al Tijara",
+    category: "Industrial & Global Trade",
+
+    description:
+      "Designed and developed a fully custom Next.js full-stack platform (frontend & backend) for Leela Al Tijara, representing global chemical sourcing, distribution, and supply-chain logistics. Features dynamic location-wise number tracking, authoritative B2B service pages, and high-performance architecture.",
+
+    preview: "https://leelaaltijara.com/",
+    caseStudy: "/portfolio",
+
+    images: [
+      "/leela/BM WEBSITE IMAGES (8).jpg",
+      "/leela/BM WEBSITE IMAGES (9).jpg",
+      "/leela/BM WEBSITE IMAGES (10).jpg",
+      "/leela/BM WEBSITE IMAGES (11).jpg",
+    ],
+
+    impact: {
+      value: "Full Stack",
+      label: "Custom Next.js & Location Tracking",
+    },
+
+    meta: {
+      client: "Leela Al Tijara",
+      services: "UI/UX Design, Full Stack Next.js Development",
+      industry: "Chemical Sourcing & Logistics",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Next.js", "React.js", "Node.js", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-code",
+        value: "Next.js",
+        label: "Custom Full Stack",
+        bold: "Frontend & Backend",
+      },
+      {
+        faIcon: "fa-location-dot",
+        value: "Geo-Tracked",
+        label: "Location-Wise",
+        bold: "Number Tracking",
+      },
+      {
+        faIcon: "fa-globe",
+        value: "Global",
+        label: "B2B Trade",
+        bold: "Presence",
+      },
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Multi-Device",
+        bold: "Responsive Design",
+      },
+    ],
+  },
+  {
+    type: "Shopify",
+
+    img: "/kelzuno/Untitled Design - 2026-12-21T134455.560.jpg",
+    title: "Kelzuno",
+    category: "E-Commerce & Lifestyle",
+
+    description:
+      "Designed and developed a modern Shopify store for Kelzuno with a clean, user-friendly layout, intuitive product discovery, responsive design, and performance-focused optimization for a seamless shopping experience.",
+
+    preview: "https://kelzuno.in/",
+    caseStudy: "/portfolio",
+
+    images: [
+      "/kelzuno/BM WEBSITE IMAGES (13).jpg",
+      "/kelzuno/BM WEBSITE IMAGES (14).jpg",
+      "/kelzuno/BM WEBSITE IMAGES (15).jpg",
+      "/kelzuno/BM WEBSITE IMAGES (16).jpg",
+      "/kelzuno/BM WEBSITE IMAGES (17).jpg",
+    ],
+
+    impact: {
+      value: "100%",
+      label: "Custom Shopify Store Development",
+    },
+
+    meta: {
+      client: "Kelzuno",
+      services: "UI/UX Design, Shopify Development",
+      industry: "E-Commerce & Lifestyle",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Fully",
+        bold: "Responsive Design",
+      },
+      {
+        faIcon: "fa-cart-shopping",
+        value: "Shopify",
+        label: "Seamless",
+        bold: "Shopping Experience",
+      },
+      {
+        faIcon: "fa-layer-group",
+        value: "Organised",
+        label: "Structured",
+        bold: "Product Categories",
+      },
+      {
+        faIcon: "fa-gauge-high",
+        value: "95+",
+        label: "Fast",
+        bold: "Store Speed",
+      },
+    ],
+  },
+  {
+    type: "Shopify",
+
+    img: "/rof/Untitled Design - 2026-12-21T133926.858.jpg",
+    title: "ROF Nutrition Store",
+    category: "Fitness & Nutrition",
+
+    description:
+      "Designed and developed a high-energy Shopify e-commerce store for ROF Nutrition, a sports nutrition brand offering pre-workouts and fitness supplements. Focused on bold athletic branding, clear product benefits, and conversion-ready checkout.",
+
+    preview: "https://www.rofnutrition.com/",
+    caseStudy: "/portfolio",
+
+    images: [
+      "/rof/BM WEBSITE IMAGES (8).jpg",
+      "/rof/BM WEBSITE IMAGES (9).jpg",
+      "/rof/BM WEBSITE IMAGES (10).jpg",
+      "/rof/BM WEBSITE IMAGES (11).jpg",
+      "/rof/BM WEBSITE IMAGES (12).jpg",
+    ],
+
+    impact: {
+      value: "100%",
+      label: "Custom Shopify Nutrition Store",
+    },
+
+    meta: {
+      client: "ROF Nutrition",
+      services: "UI/UX Design, Shopify Development",
+      industry: "Sports Nutrition & Supplements",
+      team: "4 Specialists",
+      duration: "2026",
+      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
+    },
+
+    results: [
+      {
+        faIcon: "fa-mobile-screen-button",
+        value: "100%",
+        label: "Mobile-First",
+        bold: "Store Design",
+      },
+      {
+        faIcon: "fa-cart-shopping",
+        value: "Shopify",
+        label: "High-Converting",
+        bold: "Product Pages",
+      },
+      {
+        faIcon: "fa-dumbbell",
+        value: "Fitness",
+        label: "Bold Athletic",
+        bold: "Brand Identity",
+      },
+      {
+        faIcon: "fa-gauge-high",
+        value: "Fast",
+        label: "Optimized",
+        bold: "Performance",
+      },
+    ],
+  },
+  {
+    type: "Shopify",
+
     img: "/shivarah/Untitled Design (53).png",
     title: "Shivarah Store",
     category: "Ethnic Fashion & Apparel",
@@ -1379,286 +1687,6 @@ const projects = [
         value: "Organic",
         label: "Farm-Fresh",
         bold: "Brand Identity",
-      },
-    ],
-  },
-  {
-    type: "Shopify",
-
-    img: "", // TODO: Add main card image
-    title: "The Tunics Store",
-    category: "Women's Fashion & Apparel",
-
-    description:
-      "Built a contemporary fashion e-commerce store for The Tunics, highlighting timeless silhouettes and modern women's tunics. Focused on minimalist editorial aesthetics, intuitive size & category filtering, and high-converting product pages.",
-
-    preview: "https://thetunics.in/",
-    caseStudy: "/portfolio",
-
-    images: [], // TODO: Add gallery images
-
-    impact: {
-      value: "CRO",
-      label: "Fashion Storefront Design",
-    },
-
-    meta: {
-      client: "The Tunics",
-      services: "UI/UX Design, E-Commerce Development",
-      industry: "Women's Clothing & Fashion",
-      team: "4 Specialists",
-      duration: "2026",
-      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
-    },
-
-    results: [
-      {
-        faIcon: "fa-mobile-screen-button",
-        value: "100%",
-        label: "Mobile-First",
-        bold: "Store Design",
-      },
-      {
-        faIcon: "fa-cart-shopping",
-        value: "Smooth",
-        label: "Optimized",
-        bold: "Checkout Flow",
-      },
-      {
-        faIcon: "fa-layer-group",
-        value: "Clean",
-        label: "Structured",
-        bold: "Product Catalog",
-      },
-      {
-        faIcon: "fa-palette",
-        value: "Modern",
-        label: "Editorial",
-        bold: "Brand Look",
-      },
-    ],
-  },
-  {
-    type: "Shopify",
-
-    img: "", // TODO: Add main card image
-    title: "SRB Divine Store",
-    category: "Devotional & Wholesale",
-
-    description:
-      "Developed an online wholesale and retail storefront for SRB Divine Store (Shree Rastogi Brothers), specializing in divine and religious items such as deity aasans and pooja essentials. Designed for easy bulk browsing, clear categorization, and reliable ordering.",
-
-    preview: "https://srbdivinestore.com/",
-    caseStudy: "/portfolio",
-
-    images: [], // TODO: Add gallery images
-
-    impact: {
-      value: "100%",
-      label: "Wholesale & Retail E-Commerce",
-    },
-
-    meta: {
-      client: "Shree Rastogi Brothers",
-      services: "UI/UX Design, E-Commerce Development",
-      industry: "Devotional & Spiritual Goods",
-      team: "4 Specialists",
-      duration: "2026",
-      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
-    },
-
-    results: [
-      {
-        faIcon: "fa-mobile-screen-button",
-        value: "100%",
-        label: "Fully",
-        bold: "Responsive Store",
-      },
-      {
-        faIcon: "fa-cart-shopping",
-        value: "Wholesale",
-        label: "Streamlined",
-        bold: "Bulk Ordering",
-      },
-      {
-        faIcon: "fa-layer-group",
-        value: "Organised",
-        label: "Easy",
-        bold: "Category Discovery",
-      },
-      {
-        faIcon: "fa-gauge-high",
-        value: "Fast",
-        label: "Optimized",
-        bold: "Performance",
-      },
-    ],
-  },
-  {
-    type: "Website Development",
-
-    img: "", // TODO: Add main card image
-    title: "Leela Al Tijara",
-    category: "Industrial & Global Trade",
-
-    description:
-      "Designed and developed a corporate website for Leela Al Tijara representing global chemical sourcing, distribution, and supply-chain logistics. Built with an authoritative B2B layout, structured service pages, and responsive usability.",
-
-    preview: "https://leelaaltijara.com/",
-    caseStudy: "/portfolio",
-
-    images: [], // TODO: Add gallery images
-
-    impact: {
-      value: "B2B",
-      label: "Corporate Website Development",
-    },
-
-    meta: {
-      client: "Leela Al Tijara",
-      services: "UI/UX Design, Corporate Website Development",
-      industry: "Chemical Sourcing & Logistics",
-      team: "4 Specialists",
-      duration: "2026",
-      tools: ["HTML5", "CSS3", "JavaScript"],
-    },
-
-    results: [
-      {
-        faIcon: "fa-mobile-screen-button",
-        value: "100%",
-        label: "Multi-Device",
-        bold: "Responsive Design",
-      },
-      {
-        faIcon: "fa-globe",
-        value: "Global",
-        label: "B2B Trade",
-        bold: "Presence",
-      },
-      {
-        faIcon: "fa-layer-group",
-        value: "Structured",
-        label: "Clear",
-        bold: "Service Overview",
-      },
-      {
-        faIcon: "fa-compass",
-        value: "Intuitive",
-        label: "Business",
-        bold: "Inquiry Flow",
-      },
-    ],
-  },
-  {
-    type: "Website Development",
-
-    img: "", // TODO: Add main card image
-    title: "Kelzuno",
-    category: "Media & Lifestyle",
-
-    description:
-      "Designed and developed the Kelzuno digital content platform covering technology, travel, gaming, automotive, and education. Built for fast reading, clean editorial typography, structured categories, and SEO-friendly performance.",
-
-    preview: "https://kelzuno.in/",
-    caseStudy: "/portfolio",
-
-    images: [], // TODO: Add gallery images
-
-    impact: {
-      value: "SEO",
-      label: "Content & Publishing Platform",
-    },
-
-    meta: {
-      client: "Kelzuno",
-      services: "UI/UX Design, Website Development",
-      industry: "Digital Media & Publishing",
-      team: "4 Specialists",
-      duration: "2026",
-      tools: ["HTML5", "CSS3", "JavaScript"],
-    },
-
-    results: [
-      {
-        faIcon: "fa-mobile-screen-button",
-        value: "100%",
-        label: "Fully",
-        bold: "Responsive Reading",
-      },
-      {
-        faIcon: "fa-layer-group",
-        value: "Multi-Niche",
-        label: "Organised",
-        bold: "Content Categories",
-      },
-      {
-        faIcon: "fa-gauge-high",
-        value: "95+",
-        label: "Fast",
-        bold: "Page Speed",
-      },
-      {
-        faIcon: "fa-compass",
-        value: "SEO-Ready",
-        label: "Clean",
-        bold: "Site Architecture",
-      },
-    ],
-  },
-  {
-    type: "Shopify",
-
-    img: "", // TODO: Add main card image
-    title: "ROF Nutrition Store",
-    category: "Fitness & Nutrition",
-
-    description:
-      "Designed and developed a high-energy e-commerce store for ROF Nutrition, a sports nutrition brand offering pre-workouts and fitness supplements. Focused on bold athletic branding, clear product benefits, and conversion-ready checkout.",
-
-    preview: "https://www.rofnutrition.com/",
-    caseStudy: "/portfolio",
-
-    images: [], // TODO: Add gallery images
-
-    impact: {
-      value: "100%",
-      label: "Sports Nutrition E-Commerce",
-    },
-
-    meta: {
-      client: "ROF Nutrition",
-      services: "UI/UX Design, E-Commerce Development",
-      industry: "Sports Nutrition & Supplements",
-      team: "4 Specialists",
-      duration: "2026",
-      tools: ["Shopify", "HTML5", "CSS3", "JavaScript"],
-    },
-
-    results: [
-      {
-        faIcon: "fa-mobile-screen-button",
-        value: "100%",
-        label: "Mobile-First",
-        bold: "Store Design",
-      },
-      {
-        faIcon: "fa-cart-shopping",
-        value: "D2C",
-        label: "High-Converting",
-        bold: "Product Pages",
-      },
-      {
-        faIcon: "fa-dumbbell",
-        value: "Fitness",
-        label: "Bold Athletic",
-        bold: "Brand Identity",
-      },
-      {
-        faIcon: "fa-gauge-high",
-        value: "Fast",
-        label: "Optimized",
-        bold: "Performance",
       },
     ],
   },
