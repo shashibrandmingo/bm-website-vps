@@ -20,6 +20,10 @@ const NewFooter = () => {
       path: "/web-development",
     },
     {
+      name: "App Development",
+      path: "/app-development",
+    },
+    {
       name: "Ads And Campaigns",
       path: "/ads-and-campaigns",
     },

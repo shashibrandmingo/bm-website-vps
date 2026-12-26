@@ -627,6 +627,32 @@ const BlogDetails = () => {
         ogType="article"
         ogImage={imgSrc}
         keywords={Array.isArray(blog.tags) ? blog.tags.join(", ") : "Brandmingo blog"}
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": blog.title,
+          "description": blog.metaDescription || blog.excerpt || blog.summary || blog.title,
+          "image": imgSrc,
+          "datePublished": blog.createdAt || new Date().toISOString(),
+          "dateModified": blog.updatedAt || blog.createdAt || new Date().toISOString(),
+          "author": {
+            "@type": "Organization",
+            "name": "Brandmingo",
+            "url": "https://brandmingo.com",
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Brandmingo",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://brandmingo.com/brandmingo-fab-iocn.png",
+            },
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": `https://brandmingo.com/blogs/${blog.slug || slug}`,
+          },
+        }}
       />
       {/* ── Read Progress Bar (RAF-driven ref for 60/120 FPS scrolling) ── */}
       <div ref={progressBarRef} className="bd-progress-bar" style={{ width: "0%" }} />

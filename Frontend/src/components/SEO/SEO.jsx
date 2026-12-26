@@ -1,48 +1,65 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 
+/**
+ * Route-level SEO helper.
+ * Updates existing DOM meta tags and the single #canonical-tag cleanly
+ * (zero duplicate canonical/meta tags) and optionally injects JSON-LD schema.
+ */
 export default function SEO({
-  title = "Brandmingo | Digital Marketing, Branding & Web Development Company",
-  description = "Brandmingo is a premier digital marketing, branding, and web development company in India specializing in SEO, Google Ads, Meta Ads, custom web development, and SaaS solutions.",
-  canonical = "https://brandmingo.com/",
-  keywords = "Brandmingo, digital marketing agency, SEO company, web development, branding agency, India",
-  ogType = "website",
-  ogImage = "https://brandmingo.com/brandmingo-fab-iocn.png",
+  title,
+  description,
+  canonical,
+  keywords,
+  ogType,
+  ogImage,
   schema = null,
 }) {
+  useEffect(() => {
+    if (title) {
+      document.title = title;
+      const ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute("content", title);
+      const twTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twTitle) twTitle.setAttribute("content", title);
+    }
+    if (description) {
+      const descEl = document.querySelector('meta[name="description"]');
+      if (descEl) descEl.setAttribute("content", description);
+      const ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute("content", description);
+      const twDesc = document.querySelector('meta[name="twitter:description"]');
+      if (twDesc) twDesc.setAttribute("content", description);
+    }
+    if (keywords) {
+      const kwEl = document.querySelector('meta[name="keywords"]');
+      if (kwEl) kwEl.setAttribute("content", keywords);
+    }
+    if (ogType) {
+      const typeEl = document.querySelector('meta[property="og:type"]');
+      if (typeEl) typeEl.setAttribute("content", ogType);
+    }
+    if (ogImage) {
+      const ogImg = document.querySelector('meta[property="og:image"]');
+      if (ogImg) ogImg.setAttribute("content", ogImage);
+      const twImg = document.querySelector('meta[name="twitter:image"]');
+      if (twImg) twImg.setAttribute("content", ogImage);
+    }
+    if (canonical) {
+      const canonicalEl =
+        document.getElementById("canonical-tag") ||
+        document.querySelector('link[rel="canonical"]');
+      if (canonicalEl) canonicalEl.setAttribute("href", canonical);
+      const ogUrl = document.querySelector('meta[property="og:url"]');
+      if (ogUrl) ogUrl.setAttribute("content", canonical);
+    }
+  }, [title, description, canonical, keywords, ogType, ogImage]);
+
+  if (!schema) return null;
+
   return (
     <Helmet>
-      {/* Dynamic Title */}
-      <title>{title}</title>
-
-      {/* Primary Meta Tags */}
-      <meta name="description" content={description} />
-      {keywords && <meta name="keywords" content={keywords} />}
-      <link rel="canonical" href={canonical} />
-
-      {/* Crawlers */}
-      <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-
-      {/* Open Graph / Facebook / WhatsApp */}
-      <meta property="og:title" content={title} />
-      <meta property="og:description" content={description} />
-      <meta property="og:url" content={canonical} />
-      <meta property="og:type" content={ogType} />
-      <meta property="og:image" content={ogImage} />
-      <meta property="og:site_name" content="Brandmingo" />
-
-      {/* Twitter Card */}
-      <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content={title} />
-      <meta name="twitter:description" content={description} />
-      <meta name="twitter:image" content={ogImage} />
-
-      {/* Structured Data (Schema.org JSON-LD) */}
-      {schema && (
-        <script type="application/ld+json">
-          {JSON.stringify(schema)}
-        </script>
-      )}
+      <script type="application/ld+json">{JSON.stringify(schema)}</script>
     </Helmet>
   );
 }

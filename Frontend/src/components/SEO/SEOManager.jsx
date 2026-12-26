@@ -47,6 +47,41 @@ const SEO_DATA = {
     description: "Award-winning website development company in Noida. We build lightning-fast React, Node, Next.js, WordPress, Shopify, and custom full-stack enterprise web portals for businesses in Noida, Delhi NCR, and worldwide.",
     keywords: "website development company in noida, best website development agency in noida, web developers in noida sector 62, web development company in noida sector 63, custom website development noida, responsive web design noida, react js development company noida, hire full stack developers noida, corporate website development noida, b2b website development noida, affordable website development noida, website development company near me",
   },
+  "/app-development": {
+    title: "Best Mobile App Development Company in Noida Sector 62 | Brandmingo",
+    description: "Top mobile app development company in Noida. We build high-performance Android, iOS, React Native, and Flutter mobile apps with scalable cloud backends for startups and enterprises in Noida, Delhi NCR, and worldwide.",
+    keywords: "mobile app development company in noida, app development agency in noida sector 62, android app development noida, ios app development company noida, react native app development noida, flutter app development delhi ncr, custom mobile app developers noida",
+  },
+  "/android-app-development": {
+    title: "Android App Development Company in Noida | Kotlin & Java | Brandmingo",
+    description: "Top Android app development company in Noida Sector 62. Fast, secure native Kotlin & Java Android apps with Google Play Store launch support.",
+    keywords: "android app development company in noida, android app developers noida, kotlin app development delhi ncr, Brandmingo",
+  },
+  "/ios-app-development": {
+    title: "iOS App Development Company in Noida | Swift & iPhone Apps | Brandmingo",
+    description: "Premier iOS app development company in Noida Sector 62. Sleek Swift & SwiftUI iPhone and iPad apps with Apple App Store approval support.",
+    keywords: "ios app development company in noida, iphone app development noida, swift developers delhi ncr, Brandmingo",
+  },
+  "/react-native-apps": {
+    title: "React Native App Development Company in Noida | Brandmingo",
+    description: "Launch Android & iOS apps from a single React Native codebase with Brandmingo in Noida Sector 62.",
+    keywords: "react native app development noida, hire react native developers, cross platform app development delhi ncr, Brandmingo",
+  },
+  "/flutter-app-development": {
+    title: "Flutter App Development Company in Noida | 60fps Mobile Apps | Brandmingo",
+    description: "Expert Flutter app development in Noida Sector 62. Expressive, 60fps cross-platform Android & iOS apps.",
+    keywords: "flutter app development company in noida, flutter developers noida, cross platform flutter apps delhi ncr, Brandmingo",
+  },
+  "/custom-mobile-saas-apps": {
+    title: "Custom Mobile & SaaS App Development in Noida | Brandmingo",
+    description: "End-to-end custom mobile & SaaS app development with backend APIs, admin dashboards, and payment workflows in Noida.",
+    keywords: "custom mobile app development noida, saas mobile app development, enterprise mobile apps delhi ncr, Brandmingo",
+  },
+  "/app-ui-ux-maintenance": {
+    title: "Mobile App UI/UX Design & Maintenance Services in Noida | Brandmingo",
+    description: "Interactive Figma app UI/UX design, Play Store & App Store deployment, speed tuning, and ongoing app maintenance in Noida.",
+    keywords: "mobile app ui ux design noida, app maintenance services noida, app redesign agency delhi ncr, Brandmingo",
+  },
   "/seo-optimizing": {
     title: "Best SEO Company in Noida | Rank #1 on Google Search | Brandmingo",
     description: "Dominate search engine rankings locally and globally with Brandmingo, Noida's top SEO agency. Technical SEO audits, Local Google Map 3-Pack SEO in Noida & Delhi NCR, and high-authority backlink building.",

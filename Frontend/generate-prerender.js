@@ -125,6 +125,48 @@ const ROUTES_DATA = {
     keywords: "website development company in noida, best website development agency in noida, web developers in noida sector 62, web development company in noida sector 63",
     h1: "Top Website Development Company in Noida Sector 62",
   },
+  "/app-development": {
+    title: "Best Mobile App Development Company in Noida Sector 62 | Brandmingo",
+    description: "Top mobile app development company in Noida. We build high-performance Android, iOS, React Native, and Flutter mobile apps for startups and enterprises.",
+    keywords: "mobile app development company in noida, app development agency in noida sector 62, android app development noida, ios app development noida, react native developers",
+    h1: "Best Mobile App Development Company in Noida Sector 62",
+  },
+  "/android-app-development": {
+    title: "Android App Development Company in Noida | Brandmingo",
+    description: "Top Android app development company in Noida Sector 62. Fast, secure native Kotlin & Java Android apps with Play Store launch support.",
+    keywords: "android app development company in noida, android app developers noida, kotlin app development",
+    h1: "Android App Development Company in Noida",
+  },
+  "/ios-app-development": {
+    title: "iOS App Development Company in Noida | Brandmingo",
+    description: "Premier iOS app development company in Noida Sector 62. Sleek Swift & SwiftUI iPhone and iPad apps with App Store launch support.",
+    keywords: "ios app development company in noida, iphone app development noida, swift developers",
+    h1: "iOS App Development Company in Noida",
+  },
+  "/react-native-apps": {
+    title: "React Native App Development Company in Noida | Brandmingo",
+    description: "Launch Android & iOS apps from a single React Native codebase with Brandmingo in Noida Sector 62.",
+    keywords: "react native app development noida, hire react native developers",
+    h1: "React Native App Development Company in Noida",
+  },
+  "/flutter-app-development": {
+    title: "Flutter App Development Company in Noida | Brandmingo",
+    description: "Expert Flutter app development in Noida Sector 62. Expressive 60fps cross-platform Android & iOS apps.",
+    keywords: "flutter app development company in noida, flutter developers noida",
+    h1: "Flutter App Development Company in Noida",
+  },
+  "/custom-mobile-saas-apps": {
+    title: "Custom Mobile & SaaS App Development in Noida | Brandmingo",
+    description: "End-to-end custom mobile & SaaS app development with backend APIs and admin dashboards in Noida.",
+    keywords: "custom mobile app development noida, saas mobile app development",
+    h1: "Custom Mobile & SaaS App Development in Noida",
+  },
+  "/app-ui-ux-maintenance": {
+    title: "App UI/UX Design & Maintenance Services in Noida | Brandmingo",
+    description: "Interactive Figma app UI/UX design, Play Store & App Store deployment, and ongoing app maintenance in Noida.",
+    keywords: "mobile app ui ux design noida, app maintenance services noida",
+    h1: "App UI/UX Design & Maintenance Services in Noida",
+  },
   "/seo-optimizing": {
     title: "Best SEO Company in Noida | Rank #1 on Google Search | Brandmingo",
     description: "Dominate search engine rankings locally and globally with Brandmingo, Noida's top SEO agency. Technical SEO audits, Local Google Map 3-Pack SEO in Noida & Delhi NCR.",
@@ -400,7 +442,7 @@ function generatePrerender() {
       `<meta name="twitter:description" content="${data.description.replace(/"/g, '&quot;')}" />`
     );
 
-    // 7. Inject Route-Specific WebPage, FAQ & Breadcrumb Schema
+    // 7. Inject Route-Specific WebPage, Service, FAQ & Breadcrumb Schema
     let extraSchemas = [
       {
         "@context": "https://schema.org",
@@ -412,6 +454,19 @@ function generatePrerender() {
         "inLanguage": "en-IN",
         "isPartOf": { "@id": `${BASE_URL}/#website` },
         "about": { "@id": `${BASE_URL}/#localbusiness` },
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": data.h1 || data.title,
+        "description": data.description,
+        "url": canonicalUrl,
+        "provider": { "@id": `${BASE_URL}/#localbusiness` },
+        "areaServed": [
+          { "@type": "City", "name": "Noida" },
+          { "@type": "AdministrativeArea", "name": "Delhi NCR" },
+          { "@type": "Country", "name": "India" },
+        ],
       },
     ];
     if (route !== "/") {
@@ -457,7 +512,7 @@ function generatePrerender() {
       html = html.replace("</head>", `${schemaScripts}\n  </head>`);
     }
 
-    // 8. Crawlable semantic content inside <div id="root"> (visually-hidden to prevent FOUC flash while keeping <h1>/<p> indexable)
+    // 8. Crawlable semantic content + internal links inside <div id="root"> (visually-hidden to prevent FOUC flash while giving Googlebot rich HTML & internal link graph)
     const crawlableFallback = `
     <div id="root">
       <div class="bm-initial-bar">
@@ -466,10 +521,32 @@ function generatePrerender() {
       <div class="bm-initial-nav">
         <img src="/brandmingo-fab-iocn.png" alt="Brandmingo" class="bm-initial-logo" />
       </div>
-      <header class="visually-hidden">
-        <h1>${data.h1 || data.title}</h1>
-        <p>${data.description}</p>
-      </header>
+      <main class="visually-hidden">
+        <header>
+          <h1>${data.h1 || data.title}</h1>
+          <p>${data.description}</p>
+        </header>
+        <section>
+          <h2>Brandmingo — Website, Mobile App &amp; Digital Marketing Agency in Noida Sector 62</h2>
+          <p>Located at B-806, 8th Floor, ITHUM Tower, Sector 62, Noida, UP 201309. Call +91-9990613140 or email hello@brandmingo.com for custom websites, Android &amp; iOS apps, Shopify stores, SEO, and Google/Meta Ads.</p>
+        </section>
+        <nav aria-label="Brandmingo Services">
+          <a href="/">Home</a>
+          <a href="/web-development">Website Development in Noida</a>
+          <a href="/app-development">Mobile App Development in Noida</a>
+          <a href="/android-app-development">Android App Development</a>
+          <a href="/ios-app-development">iOS App Development</a>
+          <a href="/react-native-apps">React Native App Development</a>
+          <a href="/flutter-app-development">Flutter App Development</a>
+          <a href="/seo-optimizing">SEO Agency in Noida</a>
+          <a href="/ads-and-campaigns">Google &amp; Meta Ads Agency</a>
+          <a href="/shopify">Shopify Store Development</a>
+          <a href="/react">React.js Development</a>
+          <a href="/digital-marketing-company-in-noida">Digital Marketing Company in Noida</a>
+          <a href="/portfolio">Portfolio &amp; Case Studies</a>
+          <a href="/contact-us">Contact Us</a>
+        </nav>
+      </main>
     </div>`;
 
     html = html.replace(/<div id="root">[\s\S]*?<\/div>\s*<script/is, crawlableFallback.trim() + "\n    <script");

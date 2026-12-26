@@ -140,6 +140,50 @@ const MEGA_SERVICES = [
     ],
   },
   {
+    category: "App Development",
+    to: "/app-development",
+    icon: "fa-solid fa-mobile-screen-button",
+    desc: "We design and build fast, scalable Android, iOS, and cross-platform mobile apps that engage users and grow your business.",
+    items: [
+      {
+        label: "Android App Development",
+        to: "/android-app-development",
+        icon: "fa-brands fa-android",
+        desc: "Native Kotlin & Java Android apps engineered for Google Play Store scale.",
+      },
+      {
+        label: "iOS App Development",
+        to: "/ios-app-development",
+        icon: "fa-brands fa-apple",
+        desc: "Sleek, high-performance iPhone & iPad apps built with Swift.",
+      },
+      {
+        label: "React Native Apps",
+        to: "/react-native-apps",
+        icon: "fa-brands fa-react",
+        desc: "Fast cross-platform mobile apps for Android & iOS from one codebase.",
+      },
+      {
+        label: "Flutter App Development",
+        to: "/flutter-app-development",
+        icon: "fa-solid fa-bolt",
+        desc: "Expressive 60fps mobile apps built with Google's Flutter framework.",
+      },
+      {
+        label: "Custom Mobile & SaaS Apps",
+        to: "/custom-mobile-saas-apps",
+        icon: "fa-solid fa-cubes",
+        desc: "E-commerce, booking, delivery, and enterprise mobile solutions.",
+      },
+      {
+        label: "App UI/UX & Maintenance",
+        to: "/app-ui-ux-maintenance",
+        icon: "fa-solid fa-pen-ruler",
+        desc: "Intuitive mobile app design, store deployment, and ongoing updates.",
+      },
+    ],
+  },
+  {
     category: "Ads And Campaigns",
     to: "/ads-and-campaigns",
     icon: "fa-solid fa-bullhorn",

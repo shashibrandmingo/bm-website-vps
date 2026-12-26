@@ -81,6 +81,13 @@ const WebDevelopmentNew = lazy(
   () => import("./pages/Web Development/WebDevelopmentNew"),
 );
 
+const AppDevelopment = lazy(
+  () => import("./pages/App Development/AppDevelopment"),
+);
+const AppSubServicePage = lazy(
+  () => import("./pages/App Development/AppSubServicePage"),
+);
+
 const AdsAndCampaigns = lazy(
   () => import("./pages/AdsAndCampaigns/AdsAndCampaigns"),
 );
@@ -327,6 +334,35 @@ function AppContent({ isPopupOpen, openPopup, closePopup, isCareersOpen, openCar
           <Route
             path="/web-development"
             element={<WebDevelopmentNew openPopup={openPopup} />}
+          />
+
+          <Route
+            path="/app-development"
+            element={<AppDevelopment openPopup={openPopup} />}
+          />
+          <Route
+            path="/android-app-development"
+            element={<AppSubServicePage serviceKey="android-app-development" openPopup={openPopup} />}
+          />
+          <Route
+            path="/ios-app-development"
+            element={<AppSubServicePage serviceKey="ios-app-development" openPopup={openPopup} />}
+          />
+          <Route
+            path="/react-native-apps"
+            element={<AppSubServicePage serviceKey="react-native-apps" openPopup={openPopup} />}
+          />
+          <Route
+            path="/flutter-app-development"
+            element={<AppSubServicePage serviceKey="flutter-app-development" openPopup={openPopup} />}
+          />
+          <Route
+            path="/custom-mobile-saas-apps"
+            element={<AppSubServicePage serviceKey="custom-mobile-saas-apps" openPopup={openPopup} />}
+          />
+          <Route
+            path="/app-ui-ux-maintenance"
+            element={<AppSubServicePage serviceKey="app-ui-ux-maintenance" openPopup={openPopup} />}
           />
 
           <Route path="/ads-and-campaigns" element={<AdsAndCampaigns />} />
